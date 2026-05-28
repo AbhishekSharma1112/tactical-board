@@ -1,0 +1,104 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  width: 320px;
+  background: #fff;
+  color: #1a1a1a;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal h2 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.modal label {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 6px;
+}
+
+.modal select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #ffffff;
+  outline: none;
+}
+
+.colorGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.colorDot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition:
+    transform 0.15s ease,
+    border 0.15s ease;
+}
+
+.colorDot:hover {
+  transform: scale(1.15);
+}
+
+.colorDot.active {
+  border: 2px solid #1a1a1a;
+  transform: scale(1.15);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.actions button:first-child {
+  background: #374151;
+  color: white;
+}
+
+.actions button:first-child:hover {
+  background: #4b5563;
+}
+
+.actions button:last-child {
+  background: #2274c5;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.actions button:last-child:hover {
+  background: #16a34a;
+}
